@@ -1,0 +1,9 @@
+# Riwayat Ternyata… — agar isi cerita tidak berulang (V10.0)
+
+Satu baris per naskah final (bukan hanya per video yang selesai dirender). Tabel ini dibaca oleh `variasi.py` dan oleh Claude **sebelum** membuat 10 ide baru dan **sebelum** menulis naskah. Isi kolom dengan **kata kunci pendek** dari bank di `variasi.py` (bagian sebelum tanda “—”) agar bisa dicocokkan; bila nilainya tidak ada di bank, tulis kata kunci sendiri. Sejak V10.0 cara bercerita dikunci Otak Naskah (SKILL.md 2.3), jadi riwayat mencatat **isi** cerita, bukan gaya bercerita. Kolom Kerangka diisi `detektif` atau `aturan` untuk Shorts, atau nama kerangka bab untuk video panjang (Judul diawali `[panjang]`).
+
+Bila file ini tidak tersedia (mis. percakapan baru di Claude.ai), pakai Kartu Riwayat yang pengguna tempel atau riwayat percakapan yang benar-benar dapat diakses; jangan mengklaim log telah diperbarui bila tidak bisa menulis file. Kartu Riwayat = baris tabel ini (tanpa header) yang Claude tampilkan di akhir setiap penyerahan. Riwayat format lama (V9.6, dengan kolom Sudut pandang/Bentuk/Pembuka/Penutup/Register) tetap terbaca; kolom yang tidak dipakai lagi diabaikan.
+
+| Tanggal | Judul | Kejanggalan | Ternyata | Mekanisme | Kebaikan | Pemicu | Latar | POV | Penjaga | Kerangka | Rasa | Penebusan | Ending | Frasa khas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-17 | [panjang] Guru yang Menutup Jendela Tepat Jam Sepuluh | guru menutup dua jendela kiri tiap jam 10.00 | silau papan + lubang kecil untuk murid minus tinggi; tradisi dari ibu POV | cahaya dan bayangan | menutupi kekurangan orang lain | kebiasaan tepat jam | sekolah | pengejar efisiensi atau target | lansia | rahasia kolektif | bangga | mencoret atau merobek catatan sendiri | tokoh kecil bertanya | jam sepuluh sudah ada yang punya |
