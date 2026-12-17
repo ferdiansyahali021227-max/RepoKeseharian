@@ -124,6 +124,45 @@ Muka Udin jadi kusut seperti kertas yang diremas.
 Sepi lagi.
 Udin pejamkan mata.
 
+Tok! Tok! Tok! Ngiiik! Ngiiik!
+Pak Budi, tetangga depan rumah, sedang membetulkan pagar.
+Palunya dipukul ke paku. Tok! Tok! Tok!
+Gergajinya memotong kayu. Ngiiik! Ngiiik!
+Tapi Pak Budi bukan tukang kayu.
+Pakunya bengkok.
+Dicabut. Dipukul lagi. Bengkok lagi.
+Tok! Tok! Aduh! Jempolnya kena palu.
+Pak Budi melompat-lompat sambil memegang jempol.
+Kayunya jatuh.
+Pagarnya ikut roboh.
+Brak!
+Pak Budi menatap pagarnya.
+Pagarnya menatap Pak Budi.
+"Besok saja," kata Pak Budi, lalu masuk rumah.
+Udin menutup muka dengan bantal.
+Sepi lagi.
+Udin pejamkan mata.
+
+"HALO? HALO? IYA, INI TINI! HALOOO?"
+Itu Bu Tini, tetangga sebelah kiri.
+Bu Tini sedang menyapu teras sambil menelepon.
+Sinyalnya putus-putus, jadi Bu Tini bicara makin keras.
+"APA? IKAN ASIN? OH, IKAN ASIN NAIK HARGA?"
+"BUKAN? KAKAK NAIK HAJI? ALHAMDULILLAH!"
+"BUKAN JUGA? KAKI NAIK KE MEJA?"
+Udin ikut bingung.
+Bu Tini naik ke kursi, mencari sinyal.
+Lalu naik ke meja.
+Lalu hampir naik ke genteng.
+"HALOOO? HALOOO?"
+Akhirnya teleponnya mati, karena baterainya habis.
+Bu Tini turun dari meja sambil menggerutu, lalu lanjut menyapu.
+Srek, srek, srek.
+Suara sapu itu pelan.
+Suara sapu itu... enak didengar.
+Sepi lagi.
+Udin pejamkan mata.
+
 Lalu terdengar suara paling keras di seluruh kota.
 Kak Sinta, kakak Udin, punya mikrofon karaoke baru.
 "Tes, tes. Satu, dua, tiga!"
@@ -137,8 +176,10 @@ Dedi ikut memencet bel.
 Mang Ujang kembali dan ikut memukul mangkok.
 Pak RT ikut memukul kentongan.
 Blender Nenek Ijah ikut menyala.
+Pak Budi ikut memukul palu.
+Bu Tini ikut berteriak, "HALOOO?"
 Seluruh kota jadi satu konser besar.
-Kukuruyuk! Meong! Kring! Ting! Tung! Nguuung!
+Kukuruyuk! Meong! Kring! Ting! Tung! Nguuung! Tok! Halo!
 Dan di tengah semua itu, Udin duduk di kasur, rambutnya berdiri semua.
 
 Udin keluar rumah.
@@ -155,6 +196,7 @@ Dan semuanya... diam.
 Kapten diam. Oyen dan Belang diam.
 Dedi diam. Mang Ujang diam.
 Pak RT diam. Nenek Ijah diam.
+Pak Budi diam. Bu Tini diam.
 Kak Sinta pelan-pelan menurunkan mikrofonnya.
 Satu kota menatap Udin.
 "Aku... cuma... mau... tidur siang."
@@ -166,6 +208,8 @@ Pak RT memukul kentongan satu kali, pelan sekali. Tuk.
 Mang Ujang membungkus mangkoknya dengan handuk.
 Dedi memakai kaus kaki di bel sepedanya.
 Nenek Ijah menyimpan blendernya.
+Pak Budi menyimpan palunya.
+Bu Tini mengirim pesan saja, tidak menelepon.
 Kak Sinta memakai headphone.
 Kapten si ayam... duduk manis di pagar.
 Satu kota berjalan pelan-pelan, sambil berjinjit.
@@ -176,7 +220,8 @@ Bantalnya masih empuk. Gulingnya masih wangi.
 Kipas angin berputar pelan.
 Kali ini benar-benar sepi.
 Tidak ada ayam. Tidak ada bakso. Tidak ada kentongan.
-Tidak ada kucing. Tidak ada bel. Tidak ada blender. Tidak ada karaoke.
+Tidak ada kucing. Tidak ada bel. Tidak ada blender.
+Tidak ada palu. Tidak ada telepon. Tidak ada karaoke.
 Udin pejamkan mata.
 Satu... dua... tiga...
 Dan Udin tertidur pulas.
@@ -209,7 +254,7 @@ Pakai sepatu tertukar.
 Lari keluar rumah dengan rambut berdiri.
 Di jalan, seluruh kota melambai.
 "Selamat pagi, Udin!"
-Mang Ujang. Pak RT. Nenek Ijah. Oyen dan Belang. Dedi. Kak Sinta.
+Mang Ujang. Pak RT. Nenek Ijah. Pak Budi. Bu Tini. Oyen dan Belang. Dedi. Kak Sinta.
 Dan Kapten, yang berkokok paling bangga. Kukuruyuuuk!
 
 Udin berlari sambil tertawa.
