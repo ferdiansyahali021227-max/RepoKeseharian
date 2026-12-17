@@ -6,4 +6,4 @@ Skill Claude Code tingkat proyek:
 - `.claude/skills/karpathy-guidelines` — versi skill dari pedoman yang sama.
 - `.claude/skills/caveman*`, `ultracave`, `megacave`, dll. — skill dari Caveman (Apache-2.0, lisensi di `.claude/skills/_licenses`).
 
-Pakai: ketik `/caveman` untuk mode jawaban ringkas, `stop caveman` untuk berhenti.
+Mode caveman aktif otomatis tiap sesi baru (hook SessionStart di `.claude/settings.json`). Ketik `stop caveman` untuk mematikan di sesi itu; hapus hook di `.claude/settings.json` untuk mematikan permanen.
