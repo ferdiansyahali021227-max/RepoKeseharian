@@ -5,8 +5,9 @@ Suara: VO dibuat user sendiri (AI generate) · efek suara ElevenLabs
 
 ## Naskah
 
-Di kota ini, alun-alun sedang ramai.
-Tiba-tiba... PREEET!
+Ada yang kentut di alun-alun!
+Tapi... siapa?
+Bunyinya begini... PREEET!
 Semua warga diam.
 Pak RT melirik Pak Budi.
 Pak Budi menunjuk Bu Sari.
