@@ -24,7 +24,7 @@ Kali ini... bukan balon.
 ## Audio terpakai
 - VO: rekaman user, diam awal/akhir dipotong (27,8 dtk), dinormalkan ke −12 LUFS → assets/audio/vo.wav
 - SFX ElevenLabs (eleven_text_to_sound_v3), tiap berkas −12 LUFS → assets/audio/sfx-*.wav
-- BGM: "TEMPOREX - Numbers" milik user, dari detik 0, +5 dB → assets/audio/music.mp3
+- BGM: "TEMPOREX - Numbers" milik user, dari detik 0, diturunkan ke ±−24 LUFS (12 dB di bawah VO) → assets/audio/music.mp3
 
 ## Rencana efek suara (ElevenLabs)
 - kerumunan alun-alun (ambience pelan)
